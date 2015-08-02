@@ -1,1 +1,0 @@
-This is the Blocks and Items sidebar.
