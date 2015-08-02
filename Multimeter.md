@@ -1,0 +1,1 @@
+Multimeter is a device, that currently only is used as a recipe ingredient by the Electricity Meter.
