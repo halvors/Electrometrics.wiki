@@ -2,4 +2,4 @@
 **Items**
 
 **Blocks**
-* [Electricity Meter](electricitymeter)
+* [Electricity Meter](electricity-meter)
