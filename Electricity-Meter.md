@@ -1,29 +1,6 @@
 There are 4 different tiers of the Electricity Meter. The tiers are: Basic, Advanced, Elite and Ultimate.
 
-### Basic
-Vanilla:
-Comming soon.
-
+### Recipe:
+Basic
 Mekanism:
-Comming soon.
-
-### Advanced
-Vanilla:
-Comming soon.
-
-Mekanism:
-Comming soon.
-
-### Elite
-Vanilla:
-Comming soon.
-
-Mekanism:
-Comming soon.
-
-### Ultimate
-Vanilla:
-Comming soon.
-
-Mekanism:
-Comming soon.
+![Basic Electricity Meter Recipe](http://media-elerium.cursecdn.com/attachments/25/231/basic_electricity_meter_recipe.png)
