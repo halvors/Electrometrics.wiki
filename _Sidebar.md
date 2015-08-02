@@ -1,5 +1,5 @@
 ### Blocks and Items
 **Items**
-* [Multimeter](items/multimeter)
+* [Multimeter](multimeter)
 **Blocks**
-* [Electricity Meter](blocks/electricity-meter)
+* [Electricity Meter](electricity-meter)
